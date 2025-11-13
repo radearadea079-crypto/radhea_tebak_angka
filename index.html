@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Tebak Angka 🎯</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-box">
+    <h1>🎯 Tebak Angka</h1>
+    <p>Saya menyimpan angka antara <strong>1 - 10</strong></p>
+    <input type="number" id="tebakan" placeholder="Masukkan tebakanmu" />
+    <button onclick="cekTebakan()">Tebak</button>
+    <p id="pesan"></p>
+    <button class="reset" onclick="resetGame()">Ulangi Game</button>
+  </div>
+
+  <!-- Pop-up -->
+  <div class="popup" id="popup">
+    <div class="popup-content" id="popup-content">
+      <span id="popup-emoji">😢</span>
+      <p id="popup-text">Jawabanmu salah!</p>
+      <button onclick="tutupPopup()">Tutup</button>
+    </div>
+  </div>
+
+  <!-- Kembang Api -->
+  <canvas id="fireworks"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

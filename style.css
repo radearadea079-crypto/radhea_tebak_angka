@@ -1,0 +1,119 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  overflow: hidden;
+}
+
+.game-box {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 320px;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+  outline: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+p {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.reset {
+  background: #f43f5e;
+  margin-top: 10px;
+}
+
+.reset:hover {
+  background: #e11d48;
+}
+
+/* === Popup === */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px 40px;
+  border-radius: 15px;
+  text-align: center;
+  animation: zoomIn 0.4s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.popup-content span {
+  font-size: 60px;
+  display: block;
+}
+
+.popup-content button {
+  background: #2563eb;
+  margin-top: 10px;
+}
+
+.popup-content button:hover {
+  background: #1e3a8a;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Kembang Api Canvas */
+#fireworks {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: none;
+  z-index: 1;
+}
